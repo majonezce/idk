@@ -1,0 +1,46 @@
+
+.gornji-div{
+    border: 1px solid black;
+    display: grid;
+    margin: 10px;
+    padding: 10px;
+}
+
+.box-div{
+    padding: 5px;
+    display: flex;
+    justify-content: space-between;
+}
+
+label{
+    width: 100px;
+}
+
+input{
+    width: 70%;
+}
+
+.donji-div{
+    display: flex;
+    flex-wrap: wrap;
+    padding: 10px;
+    margin: 10px;
+    
+}
+
+.grupa-div{
+    margin: 10px;
+    flex-grow: 1;
+    justify-content:left;
+}
+
+.dete-div{
+   
+    margin: 5px;
+    border: 1px dashed black;
+}
+
+.grupa-div .box-div{
+    justify-content: unset;
+
+}
